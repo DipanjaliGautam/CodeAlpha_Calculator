@@ -1,0 +1,85 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #03aba8, #9face6);
+}
+
+/* Calculator Box */
+.calculator {
+  width: 300px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Display Screen */
+#display {
+  width: 100%;
+  height: 60px;
+  font-size: 28px;
+  text-align: right;
+  padding: 10px;
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  background: rgba(243, 240, 242, 0.8);
+  box-shadow: inset 0 0 5px rgba(141, 71, 71, 0.2);
+}
+
+/* Buttons Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Buttons Style */
+.buttons button {
+  height: 55px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: rgb(21, 148, 148);
+  transition: 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Hover Effect */
+.buttons button:hover {
+  transform: scale(1.08);
+  background: #394351;
+}
+
+/* Click Effect */
+.buttons button:active {
+  transform: scale(0.95);
+}
+
+/* Operator Buttons */
+.buttons button:nth-child(4n) {
+  background: #f3cb90;
+}
+
+/* Equal Button */
+.buttons button:last-child {
+  background: #a9a9a8;
+  color: white;
+}
+
+/* Zero Button */
+.zero {
+  grid-column: span 2;
+}
+
+/* Mobile Responsive */
+@media (max-width: 400px) {
+  .calculator {
+    width: 90%;
+  }
+}
